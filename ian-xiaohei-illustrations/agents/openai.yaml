@@ -1,0 +1,6 @@
+interface:
+  display_name: "Geography Illustrations"
+  short_description: "Generate clean, hand-drawn geography and Earth science illustrations."
+  default_prompt: "Use $geo-illustrations to design and generate geography illustration assets for this textbook or article."
+policy:
+  allow_implicit_invocation: true
